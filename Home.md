@@ -1,1 +1,2 @@
-Welcome to the FinancialBigData wiki!
+1. 本周尝试了使用FP-growth算法对股票中的频繁项集进行查找，查找结果与使用Apriori算法时有较大差异，但运行速度较快
+2. 将最近几天的股票信息导入数据库进行关联规则分析
