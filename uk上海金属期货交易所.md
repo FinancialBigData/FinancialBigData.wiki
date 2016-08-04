@@ -34,6 +34,7 @@
 * 33-64位：
 
   * 前20位为0
-  * 后12位编码规则：
+  * 后12位编码规则：顺序编码
 
-### 编码下载[上海期货交易所](https://github.com/FinancialBigData/FinancialBigData/blob/master/Universal-Key(UK)/%E7%BC%96%E7%A0%81%E7%BB%93%E6%9E%9C%E6%96%87%E4%BB%B6/%E4%B8%8A%E6%B5%B7%E6%9C%9F%E8%B4%A7%E4%BA%A4%E6%98%93%E6%89%80%E6%9C%9F%E8%B4%A7.xlsx)
+### 编码下载
+* [上海期货交易所](https://github.com/FinancialBigData/FinancialBigData/blob/master/Universal-Key(UK)/%E7%BC%96%E7%A0%81%E7%BB%93%E6%9E%9C%E6%96%87%E4%BB%B6/%E4%B8%8A%E6%B5%B7%E6%9C%9F%E8%B4%A7%E4%BA%A4%E6%98%93%E6%89%80%E6%9C%9F%E8%B4%A7.xlsx)
